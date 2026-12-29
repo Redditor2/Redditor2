@@ -1,34 +1,51 @@
-## Hi there 👋
+# Hi there 👋 I'm Cotton
 
-Hi, I'm Cotton
-- 1st year CS student
-- IT trainee - exploring network and IoT/hardware security
+**Computer Science Student | IT & Cybersecurity Trainee**
 
-🔭 What I'm building:
-- 🛡️ network-side DNS filter (raspberry pi + pi-hole)
-- 💻 portable pentest lab (Kali Linux on raspberry pi)
-- 🍯 HoneyPot to detect network intusions (OpenCanary)
-- 📡 PiWatch - home network monitor with live web dashboard (using Python and Flask)
+I'm a second year Computer Science student exploring cybersecurity, networking and hardware security. I'm particularly interested in understanding how systems work, how they can be secured, and how technology can be applied to real-world environments.
 
-🌱 I’m currently learning:
-- networking · linux · web security · IoT/hardware security
+### 🔭 What I'm building
 
-🩺 Healthcare + security:
-- I'm particularly interested in the intersection of cybersecurity and healthcare- working with a medical consultancy gives me a perspective on why data protection and network security matter in clinical environments.
+I enjoy learning through hands-on projects, particularly those involving networking, hardware and software development.
 
-📫 How to reach me:
-- email cottonisabunny@gmail.com
+Some areas I've been exploring:
 
-🛠️ Skills & Tools:
+- 🛡️ **Network Security** — DNS filtering and network protection.
+- 💻 **Penetration Testing** — Building a portable security testing environment.
+- 🍯 **Threat Detection** — Exploring honeypots and network intrusion detection.
+- 📡 **Network Monitoring** — Developing tools to monitor and visualise network activity.
+- 🎨 **Interactive Systems** — Developing interactive creative experiences, exploring user experience, customisation and software architecture.
 
-**Hardware**
-Raspberry Pi, Arduino
+### 🌱 Currently learning
 
-**Networking**
-Nmap, Wireshark, Pi-hole, DNS
+- Networking & network protocols
+- Linux & system administration
+- Web application security
+- IoT & hardware security
+- Python scripting and automation
+- Software architecture and development
 
-**Languages**
-Python, Bash, Java
+### 🩺 Healthcare × Cybersecurity
 
-**Tools**
-Git, GitHub, Linux, Flask, SSH
+I'm particularly interested in the intersection of cybersecurity and healthcare.
+
+Working alongside a medical consultancy has given me an appreciation of the importance of protecting sensitive information and maintaining secure, reliable systems in clinical environments.
+
+I'd like to explore how cybersecurity can help address the challenges faced by healthcare organisations.
+
+### 🛠️ Technologies & Tools
+
+| Area | Technologies |
+|---|---|
+| **Hardware** | Raspberry Pi, Arduino |
+| **Networking** | Nmap, Wireshark, DNS, Pi-hole |
+| **Languages** | Python, Bash, Java |
+| **Tools & Platforms** | Git, GitHub, Linux, Flask, SSH |
+
+### 📫 Get in touch
+
+- **Email:** [cottonisabunny@gmail.com](mailto:cottonisabunny@gmail.com)
+
+---
+
+*Always learning, experimenting and building something new.*
